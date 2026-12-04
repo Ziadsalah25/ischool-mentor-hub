@@ -67,7 +67,7 @@ export function seed() {
     mnote: {},
     mreqs: [],
     notifs: [
-      { id: 1, to: 1, txt: "Welcome to iSchool Mentor Hub! All 30 full-time tutors, availability stats, and school schedules loaded.", dt: td(), rd: 0 }
+      { id: 1, to: 1, txt: "Welcome to iSchool Mentor Hub! Sign in to load the tutor roster.", dt: td(), rd: 0 }
     ]
   };
 }
